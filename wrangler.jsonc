@@ -1,0 +1,18 @@
+{
+  "name": "switchpool-rfp",
+  "main": "worker.js",
+  "compatibility_date": "2025-12-01",
+  "routes": [
+    {
+      "pattern": "switchpool.fastmesh.dev",
+      "custom_domain": true
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "switchpool-db",
+      "database_id": "f3bbca1c-c5a1-4c65-a704-c7639fe7831b"
+    }
+  ]
+}
